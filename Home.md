@@ -8,3 +8,8 @@
 | César Forero  | jc.foreroo1@uniandes.edu.co  | JulioCesarForero |Product Owner|
 | Cristhian Delgado  | cdelgado@uniandes.edu.co  | cristhiandp  | Scrum Master |
 | Fernando Copete  | jf.copete@uniandes.edu.co  | jfcopete  | Developer |
+
+## [Inception]()
+## [Sprint 1]()
+## [Sprint 2]()
+## [Sprint 3]()
