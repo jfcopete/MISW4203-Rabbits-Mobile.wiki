@@ -9,7 +9,7 @@
 | Cristhian Delgado  | cdelgado@uniandes.edu.co  | cristhiandp  | Scrum Master |
 | Fernando Copete  | jf.copete@uniandes.edu.co  | jfcopete  | Developer |
 
-## [Inception]()
-## [Sprint 1]()
-## [Sprint 2]()
-## [Sprint 3]()
+## [Inception](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Inception)
+## [Sprint 1](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Sprint-1)
+## [Sprint 2](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Sprint-2)
+## [Sprint 3](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Sprint-3)
