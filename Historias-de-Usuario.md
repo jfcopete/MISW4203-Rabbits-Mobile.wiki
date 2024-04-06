@@ -19,27 +19,8 @@
 
 | ID   | Nombre                                | Resumen Breve                                                                                     |
 |------|---------------------------------------|---------------------------------------------------------------------------------------------------|
-| HU01 | [Consultar catálogo de álbumes](#hu01)       | Navegar el catálogo de álbumes para seleccionar los de interés.                                   |
+| HU01 | [Consultar catálogo de álbumes](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/HU01)       | Navegar el catálogo de álbumes para seleccionar los de interés.                                   |
 | HU02 | [Consultar la información detallada de un álbum](#hu02) | Ver detalles de un álbum específico.                                                              |
-
-### Detalles de Historias de Usuario
-
-#### HU01: Consultar catálogo de álbumes
-- **Resumen:** Como un usuario visitante, quiero navegar el catálogo de los álbumes...
-- **Criterios de Aceptación:**
-  1. Los álbumes mostrados deben coincidir...
-  2. Cada álbum listado debe incluir id, name...
-  - ...
-- **Mockup:** [Enlace al mockup]
-
-#### HU02: Consultar la información detallada de un álbum
-- **Resumen:** Como usuario visitante quiero ver el detalle...
-- **Criterios de Aceptación:**
-  1. La consulta de detalles del álbum debe recuperar todos los campos...
-  2. Debe realizarse una consulta a la tabla track...
-  - ...
-- **Mockup:** [Enlace al mockup]
-
 
 
 
@@ -73,17 +54,3 @@ Como usuario visitante quiero ver el detalle...
 ![Mockup HU02](url_del_mockup)
 
 
-
-## Historias de Usuario
-
-### HU01: Consultar catálogo de álbumes
-
-- **Resumen:** Como un usuario visitante, quiero navegar el catálogo...
-- **Criterios de Aceptación:** Los álbumes mostrados deben coincidir... Cada álbum listado debe incluir id, name...
-- **Mockup:** ![Ver Mockup](url_del_mockup)
-
-### HU02: Consultar la información detallada de un álbum
-
-- **Resumen:** Como usuario visitante quiero ver el detalle...
-- **Criterios de Aceptación:** La consulta de detalles del álbum debe recuperar todos los campos... Debe realizarse una consulta a la tabla track...
-- **Mockup:** ![Ver Mockup](url_del_mockup)
