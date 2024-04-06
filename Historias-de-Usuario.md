@@ -7,12 +7,12 @@
 | HU01 | [Consultar catálogo de álbumes](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/HU01) | **Como** un usuario visitante, **quiero** navegar el catálogo de los álbumes **para** escoger los que más me interesan, explorar y seleccionar fácilmente los álbumes que despierten mi interés. |
 | HU02 | [Consultar la información detallada de un álbum](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/HU02) | **Como** usuario visitante **quiero** ver el detalle de un álbum **para** ampliar la información detallada sobre el álbum.             |
 | HU03 | [Consultar el listado de artistas](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/HU03)              | **Como** usuario visitante **quiero** ver el listado de artistas **para** escoger lo que más me interesan.                             |
-| HU04 | Consultar la información detallada de un artista | **Como** usuario visitante **quiero** ver el detalle de un artista **para** ampliar la información detallada sobre el artista.         |
-| HU05 | Consultar listado de coleccionistas           | **Como** usuario visitante **quiero** consultar el listado de coleccionistas **para** seleccionar el que más me interese.              |
-| HU06 | Consultar la información detallada de coleccionista | **Como** usuario visitante **quiero** ver el detalle de un coleccionista **para** conocer sus gustos musicales.                        |
-| HU07 | Crear un álbum                                | **Como** coleccionista **quiero** agregar un álbum al listado **para** incrementar mi lista de álbumes.                                 |
-| HU09 | Comentar un álbum                             | **Como** coleccionista **quiero** comentar un álbum **para** dar a conocer mi opinión sobre el álbum.                                  |
-| HU13 | Crear premios                                 | **Como** coleccionista **quiero** crear nuevos premios **para** poder asociarlos a los artistas con premios.                           |
+| HU04 | [Consultar la información detallada de un artista](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/HU04) | **Como** usuario visitante **quiero** ver el detalle de un artista **para** ampliar la información detallada sobre el artista.         |
+| HU05 | [Consultar listado de coleccionistas](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/HU05)           | **Como** usuario visitante **quiero** consultar el listado de coleccionistas **para** seleccionar el que más me interese.              |
+| HU06 | [Consultar la información detallada de coleccionista](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/HU06) | **Como** usuario visitante **quiero** ver el detalle de un coleccionista **para** conocer sus gustos musicales.                        |
+| HU07 | [Crear un álbum](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/HU07)                                | **Como** coleccionista **quiero** agregar un álbum al listado **para** incrementar mi lista de álbumes.                                 |
+| HU09 | [Comentar un álbum](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/HU09)                             | **Como** coleccionista **quiero** comentar un álbum **para** dar a conocer mi opinión sobre el álbum.                                  |
+| HU13 | [Crear premios](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/HU13)                                 | **Como** coleccionista **quiero** crear nuevos premios **para** poder asociarlos a los artistas con premios.                           |
 
 
 
