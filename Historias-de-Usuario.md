@@ -1,3 +1,7 @@
+## Historias de Usuario
+
+### Índice de Historias de Usuario
+
 | ID   | Nombre                        | Resumen                                                                                                         |
 |------|-------------------------------|-----------------------------------------------------------------------------------------------------------------|
 | HU01 | Consultar catálogo de álbumes | **Como** un usuario visitante, **quiero** navegar el catálogo de los álbumes **para** escoger los que más me interesan, explorar y seleccionar fácilmente los álbumes que despierten mi interés. |
