@@ -12,8 +12,7 @@
 | [HU06](https://github.com/users/jfcopete/projects/1/views/1?pane=issue&itemId=58880317) | Consultar la información detallada de coleccionista | **Como** usuario visitante **quiero** ver el detalle de un coleccionista **para** conocer sus gustos musicales.                        |
 | [HU07](https://github.com/users/jfcopete/projects/1/views/1?pane=issue&itemId=58880388) | Crear un álbum  | **Como** coleccionista **quiero** agregar un álbum al listado **para** incrementar mi lista de álbumes.                                 |
 | [HU09](https://github.com/users/jfcopete/projects/1/views/1?pane=issue&itemId=58880453) | Comentar un álbum  | **Como** coleccionista **quiero** comentar un álbum **para** dar a conocer mi opinión sobre el álbum.                                  |
-| [HU13](https://github.com/users/jfcopete/projects/1/views/1?pane=issue&itemId=58880539) | Crear premios  | **Como** coleccionista **quiero** crear nuevos premios **para** poder asociarlos a los artistas con premios.                           |
-
+| [HU14](https://github.com/users/jfcopete/projects/1/views/1?pane=issue&itemId=58880539) | Agregar un premio a un artista.  | **Como** coleccionista **quiero** poder agregar un premio a un artista **para** actualizar su información.                          |
 
 
 
