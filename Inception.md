@@ -5,3 +5,4 @@ Contrato de equipo:
 
 Documentación de la arquitectura de solución: [Documentación de la arquitectura de solución](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Documentaci%C3%B3n-de-la-soluci%C3%B3n)
 
+Backlog: [Lista de HU a trabajar](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Backlog)
