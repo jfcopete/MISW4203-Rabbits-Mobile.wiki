@@ -1,4 +1,4 @@
-Arquitectura de componentes general
+## Arquitectura de componentes general
 ### Capa UI
 La función de la IU es mostrar los datos de la aplicación en la pantalla y servir como punto principal de interacción con el usuario. Cuando los datos cambian, ya sea debido a la interacción del usuario (como cuando presiona un botón) o una entrada externa (como una respuesta de red), la IU debe actualizarse para reflejar los cambios. En efecto, la IU es una representación visual del estado de la aplicación tal como se recuperó de la capa de datos.
 
@@ -11,6 +11,7 @@ Si bien la capa de IU contiene estados relacionados y lógica de la IU, la capa 
 ![image](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/assets/29156285/f59fe54d-05f6-4229-bbc6-42dc8191336f)
 
 Reference:
+
 https://developer.android.com/topic/architecture/ui-layer?hl=es-419
 https://developer.android.com/topic/architecture/domain-layer?hl=es-419
 https://developer.android.com/topic/architecture/data-layer?hl=es-419
