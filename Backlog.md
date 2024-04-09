@@ -2,7 +2,7 @@
 
 ### Índice de Historias de Usuario
 
-| ID   | Nombre                        | Resumen |                                                                                                          |PHU|
+| ID   | Nombre                        | Resumen |                                                                                                          ||
 |------|-------|--------------------------|-----------------------------------------------------------------------------------------------------------------|---|
 | [HU01](https://github.com/users/jfcopete/projects/1/views/1?pane=issue&itemId=58879182) | Consultar catálogo de álbumes | **Como** un usuario visitante, **quiero** navegar el catálogo de los álbumes **para** escoger los que más me interesan, explorar y seleccionar fácilmente los álbumes que despierten mi interés. | Sprint1 |13|
 | [HU02](https://github.com/users/jfcopete/projects/1/views/1?pane=issue&itemId=58879670) | Consultar la información detallada de un álbum | **Como** usuario visitante **quiero** ver el detalle de un álbum **para** ampliar la información detallada sobre el álbum.             | Sprint1 |8|
