@@ -1,14 +1,14 @@
 ## Franja horaria u reglas de trabajo
 
-###Schedule
+### Franja horaria
 Lunes
-8:00 PM - 9:00 PM
+8:00 PM - 9:00 PM CO
 Miercoles
-8:00 PM - 8:30 PM
+8:00 PM - 8:30 PM CO
 Viernes
-8:00 PM - 8:30 PM
+8:00 PM - 8:30 PM CO
 
-###Reglas de trabajo
+### Reglas de trabajo
 
 * *Puntualidad en las reuniones. 
 * Entrega de calidad de las tareas asignadas cumpliendo el DoD.
