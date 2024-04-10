@@ -1,5 +1,5 @@
 # MISW4203 Equipo Rabbits
-
+## [Franja Horario y acuerdos de trabajo.](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Franja-Horaria-y-reglas-de-trabajo)
 ## Integrantes del grupo 3 (rabbits) Proyecto Vinilos
 
 | Nombre  | Correo  | Usuario Git  | Rol Scrum |
