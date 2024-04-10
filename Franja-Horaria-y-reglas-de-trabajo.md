@@ -1,17 +1,13 @@
 ## Franja horaria u reglas de trabajo
 
 ### Franja horaria
-Lunes 
 
-8:00 PM - 9:00 PM CO
-
-Miercoles
-
-8:00 PM - 8:30 PM CO
-
+Lunes   
+8:00 PM - 9:00 PM CO. 
+Miercoles. 
+8:00 PM - 8:30 PM CO.  
 Viernes
-
-8:00 PM - 8:30 PM CO
+8:00 PM - 8:30 PM CO.  
 
 ### Reglas de trabajo
 
