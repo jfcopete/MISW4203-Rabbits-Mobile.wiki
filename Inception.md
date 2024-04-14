@@ -8,3 +8,8 @@ Documentación de la arquitectura de solución: [Documentación de la arquitectu
 Backlog: [Lista de HU a trabajar](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Backlog)
 
 Prototipo UX/UI: [Diseño](https://www.figma.com/proto/E0tyx6XDdFBpPgRvH3bEsA/Rabbit-Musics?type=design&node-id=1025-6452&t=qVrvkIj49bLgV0uL-0&scaling=min-zoom&page-id=0%3A1)
+
+
+Evidencia de la reunión de equipo de la semana 1: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/EU6ZpFsQuEJKkLBeNNmT4voBPp8j-qB062InZDfdFHE05A)
+
+Evidencia de la reunión de equipo de la semana 2:[Video]()
