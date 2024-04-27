@@ -14,5 +14,5 @@
 ## [Sprint 2](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Sprint-2)
 ## [Sprint 3](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Sprint-3)
 
-## [Estrategia de Pruebas](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15136832/estrategia-pruebas.pdf)
+## [Estrategia de Pruebas](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15136836/estrategia-pruebas.pdf)
 ## [Pruebas exploratorias](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Pruebas-exploratorias)
