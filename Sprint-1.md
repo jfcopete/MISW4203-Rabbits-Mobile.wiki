@@ -1,5 +1,5 @@
 ## Sprint 1
 
-# Evidencia Acta de reunion Semana 3
+Evidencia de la reunión de equipo de la semana 3:[Acta de Reunion y compromisos Semana 3.pdf](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15143834/Acta.de.Reunion.y.compromisos.Semana.3.pdf)
 
-[Acta de Reunion y compromisos Semana 3.pdf](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15143834/Acta.de.Reunion.y.compromisos.Semana.3.pdf)
+Evidencia de la reunión de equipo de la semana 4:[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/ERcQHgt313FPhcnot9BuyDgBpBG82-_H2cQpNM9cRu5Zpg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MTyKT2)
