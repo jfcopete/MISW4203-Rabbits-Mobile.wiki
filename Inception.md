@@ -13,3 +13,9 @@ Prototipo UX/UI: [Diseño](https://www.figma.com/proto/E0tyx6XDdFBpPgRvH3bEsA/Ra
 Evidencia de la reunión de equipo de la semana 1: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/EU6ZpFsQuEJKkLBeNNmT4voBPp8j-qB062InZDfdFHE05A)
 
 Evidencia de la reunión de equipo de la semana 2:[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/ETHUF2Vp7lVOt4pwpTEykvYBBhBBWPI8dhYW5SOwL6nSCw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cicD4j)
+
+Evidencia de la reunión de equipo de la semana 3:
+[Acta de Reunion y compromisos Semana 3.pdf](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15144223/Acta.de.Reunion.y.compromisos.Semana.3.pdf)
+
+Evidencia de la reunión de equipo de la semana 4:
+https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/ERcQHgt313FPhcnot9BuyDgBpBG82-_H2cQpNM9cRu5Zpg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MTyKT2
