@@ -7,3 +7,5 @@ Evidencia de la reunión de equipo de la semana 4:[Video](https://uniandes-my.sh
 Entrega APK:[APK](https://uniandes-my.sharepoint.com/:u:/g/personal/cc_delgado_uniandes_edu_co/ERiaBVN05-pCv97AZwc4XKUB70-RGsmtTJvCumHsqI67Eg?e=UIaUuT)
 
 Release: [v1.0.0](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/releases/tag/v1.0.0)
+
+Arquitectura: [Arquitectura Aplicación W4 Rabbits.pdf](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15144771/Arquitectura.Aplicacion.W4.Rabbits.pdf)
