@@ -16,3 +16,4 @@
 
 ## [Estrategia de Pruebas](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15136836/estrategia-pruebas.pdf)
 ## [Pruebas exploratorias](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Pruebas-exploratorias)
+## [Pruebas End-2-End](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Pruebas-E2E)
