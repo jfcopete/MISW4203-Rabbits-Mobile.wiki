@@ -6,7 +6,7 @@
 
 ### Prerequisitos:
 - Tener instalado el SDK de Android.  
-- Tener un dispositivo Android físico o un emulador que permite hacer debug.
+- Tener un dispositivo Android físico o un emulador que permita hacer debug.
 - Tener la aplicación Android a probar instalada en el equipo o emulador.
 
 ### Pasos para la ejecución:
