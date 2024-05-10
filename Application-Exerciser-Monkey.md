@@ -2,7 +2,7 @@
 
 ### Entorno de Prueba utilizado:
 - Computadora: Windows 11 Home, Versión 23H2 (OS Build 22631.3447)
-- Dispositivo: Samsung Note 20 Pro con Android 13, Versión de One UI 5.1, conectado por USB.
+- Dispositivo: Samsung Note 20 Ultra con Android 13, Versión de One UI 5.1, conectado por USB.
 
 ### Prerequisitos:
 - Tener instalado el SDK de Android.  
