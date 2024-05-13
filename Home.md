@@ -19,5 +19,5 @@
 
 ## [Video Demo App](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/EVY7_wBxW7pNlASDWi4ecw8BW8wdrpT0twri48_kX4NQWA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PSoHbX)
 
-## [Resultado estrategia de pruebas: Pruebas Exploratorias W5 Iter2](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Resultado-estrategia-de-pruebas:-Pruebas-Exploratorias-W3-Iter1)
+## [Resultado estrategia de pruebas: Pruebas Exploratorias W5 Iter2](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Resultado-estrategia-de-pruebas:-Pruebas-Exploratorias-W5-Iter2)
 ## [Resultado estrategia de pruebas: Pruebas End-2-End W5 Iter2](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Pruebas-E2E)
