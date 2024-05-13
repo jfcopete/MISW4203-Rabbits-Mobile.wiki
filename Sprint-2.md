@@ -3,7 +3,8 @@
 Presentacion de Sprint 2, Todos los archivos requieren de cuenta uniandes para poder ser accedidos.
 
 ### Video Demo App
-[Descargar](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/ET7kurLTzVVLqlZT96shaXkBptgzDwckwfZ29Y6u0u7Eaw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XsZFFd)
+[Video Demo App
+](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/ET7kurLTzVVLqlZT96shaXkBptgzDwckwfZ29Y6u0u7Eaw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XsZFFd)
 
 ### APK v1.1.0
 [Demo App](https://uniandes-my.sharepoint.com/:u:/g/personal/cc_delgado_uniandes_edu_co/EU6dbAp0q65MhAdCe4zi8i4B9zo6NVMYiUQuKsgbW3AjhQ?e=eu5uqs)
