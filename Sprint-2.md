@@ -22,3 +22,7 @@ Presentacion de Sprint 2, Todos los archivos requieren de cuenta uniandes para p
 
 ### Reporte Profiler en 3 dispositivos
 [Reporte Profiler.pdf](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15289194/Reporte.Profiler.pdf)
+
+### Retrospectiva Sprint 1
+[Restrospectiva Sprint 1](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Retrospectiva-Sprint-1)
+
