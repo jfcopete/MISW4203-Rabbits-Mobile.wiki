@@ -30,5 +30,5 @@ Presentacion de Sprint 2, Todos los archivos requieren de cuenta uniandes para p
 [Gráfica de velocidad](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Burndown-Chart-Sprint-1)
 
 ### Diagramas de Arquitectura
-[Gráfica de velocidad](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Diagramas-de-arquitectura)
+[Diagrama de Arquitectura](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Diagramas-de-arquitectura)
 
