@@ -5,3 +5,6 @@
 
 ### Implementación de Monkey en la aplicación desarrollada.
 [Monkey Docs](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Application-Exerciser-Monkey)
+
+### Implementación de Monkey en la aplicación desarrollada.
+[Ripper Docs](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Rippers-Docs)
