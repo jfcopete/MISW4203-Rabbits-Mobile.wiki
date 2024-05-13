@@ -18,7 +18,7 @@ Presentacion de Sprint 2, Todos los archivos requieren de cuenta uniandes para p
 [Ripper Docs](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Rippers-Docs)
 
 ### Microoptimizaciones.
-[Ripper Docs](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Rippers-Docs)
+[Implementaciones Docs](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Microptimizaciones)
 
 ### Reporte Profiler en 3 dispositivos
 [Reporte Profiler.pdf](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15289194/Reporte.Profiler.pdf)
