@@ -26,3 +26,6 @@ Presentacion de Sprint 2, Todos los archivos requieren de cuenta uniandes para p
 ### Retrospectiva Sprint 1
 [Restrospectiva Sprint 1](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Retrospectiva-Sprint-1)
 
+### Burndown Chart Sprint 1
+[Gráfica de velocidad](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Burndown-Chart-Sprint-1)
+
