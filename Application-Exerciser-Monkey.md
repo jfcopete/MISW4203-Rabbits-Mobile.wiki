@@ -23,5 +23,8 @@
     Este comando ejecuta el Monkey corriendo 500 eventos aleatorios en la aplicación `Vinilos Rabbits`. 
 ![Paso 5](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/assets/142282285/bc201107-a20e-4505-b7b4-1b32290d4615)
 
+### Video de ejecucion de Monkey en dispositivo Fisico
+[documentación oficial de Android Monkey](https://developer.android.com/studio/test/other-testing-tools/monkey).
+
 ### Más Información:
 Puedes encontrar la lista de flags para configurar el Monkey de forma completa en la [documentación oficial de Android Monkey](https://developer.android.com/studio/test/other-testing-tools/monkey).
