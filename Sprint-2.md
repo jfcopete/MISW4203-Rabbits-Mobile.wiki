@@ -16,3 +16,6 @@ Presentacion de Sprint 2, Todos los archivos requieren de cuenta uniandes para p
 
 ### Implementación de Ripper en la aplicación desarrollada.
 [Ripper Docs](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Rippers-Docs)
+
+### Microoptimizaciones.
+[Ripper Docs](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Rippers-Docs)
