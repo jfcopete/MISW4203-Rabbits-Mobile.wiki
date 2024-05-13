@@ -24,7 +24,7 @@
 ![Paso 5](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/assets/142282285/bc201107-a20e-4505-b7b4-1b32290d4615)
 
 ### Video de ejecucion de Monkey en dispositivo Fisico
-[documentación oficial de Android Monkey](https://developer.android.com/studio/test/other-testing-tools/monkey).
+[Link al video, nivel de acceso Cuenta Uniandes](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/EW2EUYbhKU5PgH0VasYLPPEBAelAq1D0tvyuuIWtQnPvvA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gXiYWy).
 
 ### Más Información:
 Puedes encontrar la lista de flags para configurar el Monkey de forma completa en la [documentación oficial de Android Monkey](https://developer.android.com/studio/test/other-testing-tools/monkey).
