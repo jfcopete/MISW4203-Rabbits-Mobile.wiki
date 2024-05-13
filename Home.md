@@ -15,7 +15,7 @@
 ## [Sprint 2](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Sprint-2)
 ## [Sprint 3](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Sprint-3)
 
-## [Estrategia de Pruebas](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15144502/estrategia-pruebas.1.pdf)
+## [Estrategia de Pruebas Sprint 2](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15289575/estrategia-pruebas.sprint.2.2.pdf)
 
 ## [Video Demo App](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/EVY7_wBxW7pNlASDWi4ecw8BW8wdrpT0twri48_kX4NQWA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PSoHbX)
 
