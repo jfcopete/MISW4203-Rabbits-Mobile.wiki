@@ -23,5 +23,5 @@
 [Grafo de imagenes del Ripper y video de ejecución del dispositivo virtual (Nivel de acceso: Cuenta uniandes)](https://uniandes-my.sharepoint.com/:f:/g/personal/cc_delgado_uniandes_edu_co/EgybURb_PAlJrl9X1LFWK1oBmHMlX4V1PSexeEUrFhL75g?e=pAlaOY)
 
 ### Más Información:
-Para entender más sobre cómo configurar y ejecutar pruebas con rippers en Firebase Test Lab, visita la [documentación oficial de Firebase Test Lab Robo Tests](https://firebase.google.com/docs/test-lab/android/robo).
+Para entender más sobre cómo configurar y ejecutar pruebas con rippers en Firebase Test Lab, visita la [documentación oficial de Firebase Test Lab Robo Tests](https://firebase.google.com/docs/test-lab/android/robo-ux-test).
 
