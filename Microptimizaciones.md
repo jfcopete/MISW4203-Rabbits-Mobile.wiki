@@ -1,5 +1,13 @@
 Para entregar una mejor version del aplicativo se han implementado microoptimizaciones basados en las siguientes categorias:
 
+## Buenas practicas de arquitecura
+
+Se ha implementado la arquitectura MVVM, complementada con un adaptador para el servicio que realiza las solicitudes HTTP al servicio externo de vinilos (__VinilosApiService__). Además, hemos incorporado el patrón _Repository_ para desacoplar las diversas fuentes de información, ya sea servicios externos, caché o bases de datos locales. Esta estructura modular garantiza una organización clara y una gestión eficiente de los datos en la aplicación.
+
+![image](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/assets/140982499/fc69f858-fd32-429a-b770-0a6f28412cf1)
+
+
+
 ## Caching
 
 Se ha implementado un sistema de almacenamiento en caché para el listado de coleccionistas. Esto significa que la primera vez que el usuario solicita la información de los coleccionistas, se obtiene a través de un servicio HTTP y la respuesta se guarda en la caché. De este modo, cuando el usuario vuelva a acceder al listado de coleccionistas, incluso si está offline, tendrá acceso a la información almacenada en caché, lo que garantiza una experiencia fluida y rápida.
