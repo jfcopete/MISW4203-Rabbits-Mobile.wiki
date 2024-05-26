@@ -7,10 +7,11 @@ Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para 
 
 ### APK v1.1.0
 
-### Acta de reunion semana 5
+### Acta de reunion semana 7
 
 
-### Video reunion semana 6
+### Video reunion semana 8
+https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/EQMP81eTHslFvlOU2UcRCCYBilI72ALm-mkK7FrUtveGoQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0NTLxE
 
 
 ### Estrategia de pruebas actualizada para Sprint 3
