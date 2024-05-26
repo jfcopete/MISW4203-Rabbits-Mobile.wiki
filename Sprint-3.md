@@ -4,21 +4,28 @@ Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para 
 
 ### Video Demo App
 --------------------------------------------------------------------------------
-
 ### APK v1.1.0 : [APK v1.2.0](https://uniandes-my.sharepoint.com/:f:/g/personal/cc_delgado_uniandes_edu_co/EpIN_NId_ANFrri-7NYjmm8BxzU6rrG-2xu3c90fopTFPA?e=jLw5Eu)
 --------------------------------------------------------------------------------
 ### Acta de reunion semana 7 : [Bitácora semana 7](https://uniandes-my.sharepoint.com/:w:/g/personal/cc_delgado_uniandes_edu_co/ERDjpZVfIUtEsMd_h32KV-IBvVXJ7X8DX9ekp4qHUGhvcw?e=ArvOi8)
 --------------------------------------------------------------------------------
-
 ### Video reunion semana 8 : [Video Reunion semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/EQMP81eTHslFvlOU2UcRCCYBilI72ALm-mkK7FrUtveGoQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0NTLxE)
 --------------------------------------------------------------------------------
-
+### Retrospectiva Sprint 2 : [Retrospectiva Sprint 2](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Retroespectiva-Sprint-2)
+--------------------------------------------------------------------------------
+### Diagramas de Arquitectura : [Diagramas de Arquitectura](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Diagramas-de-arquitectura)
+--------------------------------------------------------------------------------
 ### Estrategia de pruebas actualizada para Sprint 3
 --------------------------------------------------------------------------------
-
+### Burndown Chart Sprint 2
+--------------------------------------------------------------------------------
+### Microoptimizaciones.
+--------------------------------------------------------------------------------
+### Reporte Profiler en 3 dispositivos
+--------------------------------------------------------------------------------
+### Analisis de accesibilidad
+--------------------------------------------------------------------------------
 ### Implementación de Monkey en la aplicación desarrollada.
 --------------------------------------------------------------------------------
-
 ### Implementación de Ripper en la aplicación desarrollada.
 
 #### [Grafo de Ripper Dispositivos Virtuales](https://uniandes-my.sharepoint.com/:i:/g/personal/cc_delgado_uniandes_edu_co/EfdsV4qArnFKr3u-KLnnA78BXvAkn_-Du8d2ii5fxBn6mg?e=f1paPw)
@@ -29,31 +36,18 @@ Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para 
 
 #### [Grafo de Ripper Dispositivos Fisico](https://uniandes-my.sharepoint.com/:i:/g/personal/cc_delgado_uniandes_edu_co/ERrJa9fRMb5Krzcv8NPY7BABWpbTY3LeFzxfYKSnyskAtA?e=ehh9me)
 --------------------------------------------------------------------------------
-
-### Microoptimizaciones.
-
---------------------------------------------------------------------------------
-
-### Reporte Profiler en 3 dispositivos
---------------------------------------------------------------------------------
-
-
 ### [Resultados pruebas exploratorias W8 I3](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Resultado-estrategia-de-pruebas:-Pruebas-Exploratorias-W5-Iter2)
 --------------------------------------------------------------------------------
-
 ### [Resultados pruebas End-To-End W8 I3](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Pruebas-E2E)
 --------------------------------------------------------------------------------
 
 
-### Retrospectiva Sprint 2 : [Retrospectiva Sprint 2](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Retroespectiva-Sprint-2)
---------------------------------------------------------------------------------
-
-### Burndown Chart Sprint 2
---------------------------------------------------------------------------------
 
 
-### Diagramas de Arquitectura : [Diagramas de Arquitectura](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Diagramas-de-arquitectura)
---------------------------------------------------------------------------------
+
+
+
+
 
 
 ### Las prácticas ágiles (8 puntos)
