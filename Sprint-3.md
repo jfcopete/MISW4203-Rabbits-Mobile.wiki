@@ -48,7 +48,7 @@ Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para 
 
 
 ### Diagramas de Arquitectura
-
+[Diagramas de Arquitectura](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Diagramas-de-arquitectura)
 
 
 ### Las prácticas ágiles (8 puntos)
