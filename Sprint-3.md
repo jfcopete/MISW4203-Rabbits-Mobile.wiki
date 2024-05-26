@@ -19,11 +19,11 @@ Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para 
 
 
 ### Implementación de Ripper en la aplicación desarrollada.
-## Grafo de Ripper Dispositivos Virtuales(https://uniandes-my.sharepoint.com/:i:/g/personal/cc_delgado_uniandes_edu_co/EfdsV4qArnFKr3u-KLnnA78BXvAkn_-Du8d2ii5fxBn6mg?e=f1paPw)
-## Video de Ripper Dispositivos Virtuales(https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/EbGdp_9WPzxHjnlNknsENZ0BgeOlsKVeqSE-txrbuCZ75A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=M73qef)
+## [Grafo de Ripper Dispositivos Virtuales](https://uniandes-my.sharepoint.com/:i:/g/personal/cc_delgado_uniandes_edu_co/EfdsV4qArnFKr3u-KLnnA78BXvAkn_-Du8d2ii5fxBn6mg?e=f1paPw)
+## [Video de Ripper Dispositivos Virtuales](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/EbGdp_9WPzxHjnlNknsENZ0BgeOlsKVeqSE-txrbuCZ75A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=M73qef)
 
-## Video de Ripper Dispositivos Fisico(https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/EUx1j0Po9mBIkSfy5rPbq_0BYuNHfz1g3QnwQ5pj_GN6KA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ikdqx7)
-## Grafo de Ripper Dispositivos Fisico(https://uniandes-my.sharepoint.com/:i:/g/personal/cc_delgado_uniandes_edu_co/ERrJa9fRMb5Krzcv8NPY7BABWpbTY3LeFzxfYKSnyskAtA?e=ehh9me)
+## [Video de Ripper Dispositivos Fisico](https://uniandes-my.sharepoint.com/:v:/g/personal/cc_delgado_uniandes_edu_co/EUx1j0Po9mBIkSfy5rPbq_0BYuNHfz1g3QnwQ5pj_GN6KA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ikdqx7)
+## [Grafo de Ripper Dispositivos Fisico](https://uniandes-my.sharepoint.com/:i:/g/personal/cc_delgado_uniandes_edu_co/ERrJa9fRMb5Krzcv8NPY7BABWpbTY3LeFzxfYKSnyskAtA?e=ehh9me)
 
 
 ### Microoptimizaciones.
