@@ -1,1 +1,38 @@
 ## Sprint 3
+
+Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para poder ser accedidos.
+
+### Video Demo App
+
+
+### APK v1.1.0
+
+### Acta de reunion semana 5
+
+
+### Video reunion semana 6
+
+
+### Estrategia de pruebas actualizada para Sprint 3
+
+### Implementación de Monkey en la aplicación desarrollada.
+
+
+### Implementación de Ripper en la aplicación desarrollada.
+
+
+### Microoptimizaciones.
+
+
+### Reporte Profiler en 3 dispositivos
+
+
+### Retrospectiva Sprint 2
+
+
+### Burndown Chart Sprint 2
+
+
+### Diagramas de Arquitectura
+
+
