@@ -33,6 +33,9 @@ Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para 
 ### Reporte Profiler en 3 dispositivos
 
 
+## [Resultados pruebas exploratorias W8 I3](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Resultado-estrategia-de-pruebas:-Pruebas-Exploratorias-W5-Iter2)
+
+
 ### Retrospectiva Sprint 2
 
 
