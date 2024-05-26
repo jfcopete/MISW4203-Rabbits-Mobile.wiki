@@ -39,3 +39,7 @@ Presentacion de Sprint 2, Todos los archivos requieren de cuenta uniandes para p
 ### Diagramas de Arquitectura
 [Diagrama de Arquitectura](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Diagramas-de-arquitectura)
 
+### Resultado estrategia de pruebas
+[Pruebas Exploratorias W5 Iter2](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Resultado-estrategia-de-pruebas:-Pruebas-Exploratorias-W5-Iter2)
+### Resultado estrategia de pruebas
+[Pruebas End-2-End W5 Iter2](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Pruebas-E2E)
