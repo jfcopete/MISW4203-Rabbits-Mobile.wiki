@@ -36,3 +36,13 @@ Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para 
 ### Diagramas de Arquitectura
 
 
+
+### Las prácticas ágiles (8 puntos)
+
+### la documentación (12 puntos)
+
+### el diseño y construcción (48 puntos)
+
+### la calidad (32 puntos)
+
+
