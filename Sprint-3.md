@@ -42,7 +42,7 @@ Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para 
 
 
 ### Retrospectiva Sprint 2
-
+[Retrospectiva Sprint 2](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Retroespectiva-Sprint-2)
 
 ### Burndown Chart Sprint 2
 
