@@ -16,7 +16,7 @@ Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para 
 --------------------------------------------------------------------------------
 ### Estrategia de pruebas actualizada para Sprint 3:  [Estrategia-pruebas Sprint 3.pdf](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15449256/Estrategia-pruebas.Sprint.3.pdf)
 --------------------------------------------------------------------------------
-### Burndown Chart Sprint 2
+### Burndown Charts : [Burndown Charts S1, S2, S3](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Burndown-Chart-Sprint-1)
 --------------------------------------------------------------------------------
 ### Microoptimizaciones.
 --------------------------------------------------------------------------------
