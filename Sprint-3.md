@@ -19,6 +19,7 @@ Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para 
 ### Burndown Charts : [Burndown Charts S1, S2, S3](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Burndown-Chart-Sprint-1)
 --------------------------------------------------------------------------------
 ### Microoptimizaciones.
+[Microoptimizaciones](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Microptimizaciones)
 --------------------------------------------------------------------------------
 ### Reporte Profiler en 3 dispositivos: [Reporte Profiler Sprint 3.pdf](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15449449/Reporte.Profiler.Sprint.3.pdf)
 --------------------------------------------------------------------------------
