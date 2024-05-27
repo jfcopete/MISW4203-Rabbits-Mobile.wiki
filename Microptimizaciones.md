@@ -21,6 +21,14 @@ Se han implementado corutinas en el manejo de solicitudes asíncronas, dentro de
 
 ![image](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/assets/140982499/f41384d9-92ce-49f6-942a-5cc1d722964e)
 
+## Otras Micro-optimizaciones
+Descripción de Microoptimizaciones Básicas para Mejorar el Rendimiento y la Memoria en Kotlin
+
+Uso de Variables Inmutables:
+Preferimos val sobre var para garantizar que las variables no cambien inesperadamente, lo que permite al compilador realizar optimizaciones adicionales.
+
+Evitar Operaciones Costosas en Bucles:
+Calculamos valores constantes fuera de los bucles para evitar operaciones repetitivas y mejorar la eficiencia.
 
 ## Buenas practicas para evitar ANRs
 
