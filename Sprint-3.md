@@ -20,11 +20,11 @@ Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para 
 --------------------------------------------------------------------------------
 ### Microoptimizaciones.
 --------------------------------------------------------------------------------
-### Reporte Profiler en 3 dispositivos
+### Reporte Profiler en 3 dispositivos: [Reporte Profiler Sprint 3.pdf](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/files/15449449/Reporte.Profiler.Sprint.3.pdf)
 --------------------------------------------------------------------------------
 ### Analisis de accesibilidad
 --------------------------------------------------------------------------------
-### Implementación de Monkey en la aplicación desarrollada.
+### Implementación de Monkey en la aplicación desarrollada. : [Monkey](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Application-Exerciser-Monkey)
 --------------------------------------------------------------------------------
 ### Implementación de Ripper en la aplicación desarrollada.
 
