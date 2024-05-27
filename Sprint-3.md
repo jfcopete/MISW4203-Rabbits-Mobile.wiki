@@ -4,7 +4,7 @@ Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para 
 
 ### Video Demo App
 --------------------------------------------------------------------------------
-### APK v1.1.0 : [APK v1.2.0](https://uniandes-my.sharepoint.com/:f:/g/personal/cc_delgado_uniandes_edu_co/EpIN_NId_ANFrri-7NYjmm8BxzU6rrG-2xu3c90fopTFPA?e=jLw5Eu)
+### APK v1.2.0 : [APK v1.2.0](https://uniandes-my.sharepoint.com/:f:/g/personal/cc_delgado_uniandes_edu_co/EpIN_NId_ANFrri-7NYjmm8BxzU6rrG-2xu3c90fopTFPA?e=jLw5Eu)
 --------------------------------------------------------------------------------
 ### Acta de reunion semana 7 : [Bitácora semana 7](https://uniandes-my.sharepoint.com/:w:/g/personal/cc_delgado_uniandes_edu_co/ERDjpZVfIUtEsMd_h32KV-IBvVXJ7X8DX9ekp4qHUGhvcw?e=ArvOi8)
 --------------------------------------------------------------------------------
