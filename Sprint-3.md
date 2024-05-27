@@ -36,30 +36,9 @@ Presentación de Sprint 3, Todos los archivos requieren de cuenta uniandes para 
 
 #### [Grafo de Ripper Dispositivos Fisico](https://uniandes-my.sharepoint.com/:i:/g/personal/cc_delgado_uniandes_edu_co/ERrJa9fRMb5Krzcv8NPY7BABWpbTY3LeFzxfYKSnyskAtA?e=ehh9me)
 --------------------------------------------------------------------------------
-### [Resultados pruebas exploratorias W8 I3](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Resultado-estrategia-de-pruebas:-Pruebas-Exploratorias-W5-Iter2)
+### Resultado Estrategia de Pruebas: [Resultados pruebas exploratorias W8 I3](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Resultado-estrategia-de-pruebas:-Pruebas-Exploratorias-W5-Iter2)
 --------------------------------------------------------------------------------
-### [Resultados pruebas End-To-End W8 I3](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Pruebas-E2E)
---------------------------------------------------------------------------------
-
-
-
-
-
-
-
-
-
-
-### Las prácticas ágiles (8 puntos)
---------------------------------------------------------------------------------
-
-### la documentación (12 puntos)
---------------------------------------------------------------------------------
-
-### el diseño y construcción (48 puntos)
---------------------------------------------------------------------------------
-
-### la calidad (32 puntos)
+### Resultado Estrategia de Pruebas: [Resultados pruebas End-To-End W8 I3](https://github.com/jfcopete/MISW4203-Rabbits-Mobile/wiki/Pruebas-E2E)
 --------------------------------------------------------------------------------
 
 
